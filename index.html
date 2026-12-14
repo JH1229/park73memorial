@@ -120,12 +120,27 @@ footer{background:#EEF1F2}
 .nav .in{max-width:900px;margin:0 auto;display:flex;gap:4px 24px;overflow-x:auto;padding:12px 24px;font-size:13px;white-space:nowrap;scrollbar-width:none}
 .nav a{text-decoration:none;color:var(--sub)}
 .intro{padding:88px 0 8px}.intro p{margin:0 0 1.5em}.intro .big{font-size:clamp(22px,4.6vw,28px);line-height:1.7;font-weight:700;margin:0 0 32px}
+.event-parts {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  align-items: baseline;
+  gap: 0.35rem 0.9rem;
+  margin: 0.85rem 0 1.15rem;
+  font-size: clamp(1rem, 2.5vw, 1.16rem);
+  line-height: 1.55;
+}
+.event-parts dt { color: var(--green); font-size: 0.88em; font-weight: 700; }
+.event-parts dd { margin: 0; font-weight: 600; }
 </style>
 <nav class="nav sans" aria-label="주 메뉴"><div class="in"><a href="#event">행사 안내</a><a href="#voices">추모글</a><a href="#/board">전체 글</a><a href="#bio">故 박재흥 (1973–2026)</a><a href="#leave">글 남기기</a></div></nav>
 <section id="event" class="event" aria-labelledby="event-heading">
   <div class="wrap">
     <h2 id="event-heading">행사 안내</h2>
-    <p class="event-name">서울대학교 휴머노이드 심포지엄 · 故 박재흥 교수 추모식 · 추모만찬</p>
+    <dl class="event-parts">
+      <dt class="sans">1부</dt><dd>서울대학교 휴머노이드 심포지엄</dd>
+      <dt class="sans">2부</dt><dd>故 박재흥 교수 추모식</dd>
+      <dt class="sans">3부</dt><dd>추모만찬</dd>
+    </dl>
     <dl class="event-facts sans">
       <dt>일시</dt><dd><time datetime="2026-12-29">2026년 12월 29일(화)</time></dd>
       <dt>장소</dt><dd>서울대학교 해동첨단공학관(303동) · 310동 e-라운지</dd>
@@ -194,7 +209,6 @@ footer{border-top:1px solid var(--line);padding:36px 0 64px;font-size:12.5px;col
 footer p{margin:0 0 6px}
 </style>
 <footer class="sans"><div class="wrap">
-  <p><b>자료</b> 제어·로봇·시스템학회지 제32권 제2·3호(2026) 특별기고문 「故 박재흥 교수를 기리며」 · IEEE Robotics &amp; Automation Magazine, 2026년 9월 · 스탠퍼드 로보틱스연구소 추모사</p>
   <p>문의 ri@snu.ac.kr · 02-880-1638 &nbsp;|&nbsp; 서울대학교 로보틱스연구소 · © 2026 SNU Robotics Institute</p>
 </div></footer>
 <style>.story{padding:56px 0 96px;border-top:1px solid var(--line)}.story summary{cursor:pointer;font-family:'Noto Sans KR',sans-serif;font-size:15px;color:var(--sub);text-align:center;list-style:none}.story summary::-webkit-details-marker{display:none}</style>
