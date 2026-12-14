@@ -35,7 +35,7 @@ const tributes = [
       ]
     ],
     "sign": "— Oussama",
-    "note": "한글은 연구소에서 옮긴 번역입니다. (번역 검수 필요)",
+    "note": "한글은 연구소에서 옮긴 번역입니다.",
     "photo": true,
     "cardimg": "./assets/khatib-park.jpg",
     "cardalt": "오사마 카팁 교수와 박재흥 교수"
@@ -80,7 +80,7 @@ const tributes = [
       ]
     ],
     "sign": "",
-    "note": "한글은 연구소에서 옮긴 번역입니다(번역 검수 필요). © 2026 IEEE. 영어 원문은 아래 PDF로도 볼 수 있습니다.",
+    "note": "한글은 연구소에서 옮긴 번역입니다. © 2026 IEEE. 영어 원문은 아래 PDF로도 볼 수 있습니다.",
     "pdf": "./assets/ieee-in-memoriam-jaeheung-park.pdf",
     "cardimg": "./assets/ieee-header.jpg",
     "cardalt": "IEEE 학회지 In Memoriam: Jaeheung Park 첫머리",
@@ -697,7 +697,6 @@ const tributes = [
       "언젠가 아이들이 아빠에게 소중한 지인들과 제자들에게 어떤 말을 남기고 싶은지 물었을 때, 남편은 이렇게 답했습니다. “그동안 감사했습니다.”",
       "길지 않은 삶이었지만 최고의 인생을 행복하고 즐겁게 살았기에 후회가 없다고 말했던 사람, 박재흥 씨! 함께한 모든 날이 선물이었고, 고맙고 또 고맙습니다. 사랑합니다."
     ],
-    "sign": "",
-    "note": "유가족 확인 필요"
+    "sign": ""
   }
 ];
