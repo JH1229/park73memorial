@@ -3,7 +3,7 @@
   const program = [
     {
       title: "1부 · 서울대학교 휴머노이드 심포지엄",
-      time: "10:00–16:40",
+      time: "10:30–16:40",
       location: venue,
       items: [
         { time: "10:00–10:30", title: "등록 및 입장" },
