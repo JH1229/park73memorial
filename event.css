@@ -108,14 +108,14 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--green); outline
 .talk-card + .talk-card { margin-top: 0.55rem; }
 .talk-profile {
   display: grid;
-  grid-template-columns: 4.3rem minmax(0, 1fr);
+  grid-template-columns: 128px minmax(0, 1fr);
   align-items: center;
   gap: 0.85rem;
 }
 .talk-photo {
   display: grid;
   place-items: center;
-  aspect-ratio: 1;
+  aspect-ratio: 4 / 5;
   overflow: hidden;
   background: var(--bg);
   border: 1px solid var(--line);
@@ -140,6 +140,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--green); outline
   color: var(--sub);
 }
 @media (max-width: 680px) {
+  .talk-profile { grid-template-columns: 88px minmax(0, 1fr); }
   #event, #voices, #leave, #bio { scroll-margin-top: 6rem; }
   #bio .tl { grid-template-columns: max-content minmax(0, 1fr); gap: 0.7rem 0.85rem; }
   #bio .tl span { overflow-wrap: anywhere; }
