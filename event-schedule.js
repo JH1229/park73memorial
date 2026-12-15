@@ -16,7 +16,7 @@
           talks: [
             {
               name: "김상현",
-              honorific: "교수님",
+              honorific: "교수",
               affiliation: "경희대학교 RCI Lab",
               photo: "./assets/shkim.jpg",
               title: "전신 제어에서 Physical AI까지: 구속조건을 지키는 휴머노이드 조작 제어",
