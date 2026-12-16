@@ -47,6 +47,7 @@ function route(){
  var h=location.hash||'#/';
  if(h.indexOf('#/post/')===0){show('post');drawPost(h.slice(7));window.scrollTo({top:0,behavior:'instant'})}
  else if(h==='#/schedule' && document.getElementById('view-schedule')){show('schedule');window.scrollTo({top:0,behavior:'instant'})}
+ else if(h==='#/robots'){show('robots');window.scrollTo({top:0,behavior:'instant'})}
  else if(h==='#/board'){show('board');drawBoard();window.scrollTo({top:0,behavior:'instant'})}
  else{show('main');if(h.length>2&&h.charAt(1)!=='/'){var el=document.getElementById(h.slice(1));if(el)el.scrollIntoView()}else{window.scrollTo({top:0,behavior:'instant'})}}
 }

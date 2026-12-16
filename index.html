@@ -102,17 +102,23 @@ footer{background:#EEF1F2}
 .hero .nm span{display:block;font-size:.72em;font-weight:400;color:#4F6B80}
 .hint{position:absolute;bottom:22px;left:0;right:0;text-align:center;font-size:12px;color:#4F6B80;letter-spacing:.14em;font-family:'Noto Sans KR',sans-serif}
 .inv{font-size:16px;line-height:1.95;color:#1E2A33;max-width:520px;position:relative;background:linear-gradient(to right,rgba(238,241,242,.88) 70%,rgba(238,241,242,0))}.inv p{margin:0 0 1.3em}.inv .d{display:none}.inv .goleave{font-family:Noto Sans KR,Apple SD Gothic Neo,Malgun Gothic,sans-serif;font-size:13px;font-weight:400;color:#2F5A2A;border-bottom:1px solid #2F5A2A;text-decoration:none;white-space:nowrap;margin-left:4px}@media(min-width:720px){.inv .d{display:inline}.inv{font-size:18px}}.hero{min-height:0!important}.hero .in{padding:26px 22px 22px!important;display:grid;grid-template-columns:auto 1fr;column-gap:16px;align-items:center}.hero .box{width:100px!important;grid-column:1;grid-row:1/3}.hero .box h1{font-size:16px!important}.hero .en{grid-column:2;grid-row:1;margin:0!important;font-size:10.5px!important;align-self:end}.hero .nm{grid-column:2;grid-row:2;margin:12px 0 0!important;font-size:15px!important;align-self:start}.inv{grid-column:1/-1;font-size:14px!important;line-height:1.85!important}.inv p{margin:0 0 .9em!important}.inv p:last-child{margin:0!important}@media(min-width:720px){.hero .box{width:150px!important}.hero .box h1{font-size:22px!important}.inv{font-size:16px!important}}
+
+.hero .en{font-size:clamp(16px,4.7vw,26px)!important;font-weight:700!important;letter-spacing:.08em!important;line-height:1.7!important;margin:30px 0 0!important;color:#14202A!important}
+#view-main .hero .in{grid-template-columns:1fr!important}#view-main .hero .in .box{width:auto!important;aspect-ratio:auto!important;display:block!important;padding:20px 30px!important;grid-column:1!important;grid-row:1!important;justify-self:start}#view-main .hero .in .box h1{writing-mode:horizontal-tb!important;font-size:clamp(26px,7.4vw,44px)!important;line-height:1.4!important;letter-spacing:.02em!important}#view-main .hero .in .en{grid-column:1!important;grid-row:2!important;margin:26px 0 0!important;font-size:clamp(16px,4.7vw,26px)!important}#view-main .hero .in .nm{grid-column:1!important;grid-row:3!important;margin:20px 0 0!important;font-size:clamp(17px,4.4vw,24px)!important}@media(min-width:560px){#view-main .hero .in .box h1 br{display:none}}
+#view-main .hero .in .en{font-family:Newsreader,Georgia,Times New Roman,serif!important;font-weight:600!important;letter-spacing:.01em!important;font-size:clamp(20px,5.6vw,32px)!important;line-height:1.45!important;text-transform:none!important}
 </style>
 <section class="hero">
   <img class="snow" alt="" src="./assets/winter.jpg">
   <div class="in">
     
-    <div class="box"><h1>휴머노이드의<br>겨울을 지나서</h1></div>
-    <p class="en">HE WALKED THROUGH WINTER,<br>SO WE COULD WALK IN SPRING</p>
-    <p class="nm">故 박재흥 교수 (1973 – 2026)<span>서울대학교 융합과학기술대학원</span></p>
+    <div class="box"><h1>휴머노이드의 <br>겨울을 지나서</h1></div>
+    <p class="en">He walked through winter,<br>so we could walk in spring</p>
+    <p class="nm">故 박재흥 교수 (1973 – 2026)<span>서울대학교 동적로봇시스템 연구실</span></p>
   <div style="height:18px;grid-column:1/-1"></div><div class="inv"><p>오랜 세월 휴머노이드는 한낱 꿈으로 여겨졌습니다.<br class="d"> 불과 몇 년 전만 해도 연구계획서에 휴머노이드라는<br class="d"> 글자만 들어가도 탈락한다는 말이 현실이었습니다.</p>
   <p>故 박재흥 교수는 그 추운 시절에도<br class="d"> 꿈에 도전하는 사람들의 작은 세계를 만들고<br class="d"> 스스로 끝없이 도전하고 이루어내었습니다.</p>
-  <p>휴머노이드의 긴 겨울이 지나가자 그의 생애도 지나갔습니다.<br class="d"> 봄을 가져온 사람을 기억하는 자리를 마련하였습니다.<br class="d"> 추모글을 남겨주시면 게재해 드립니다. <a class="goleave" href="#leave-btn">글 남기기 ↓</a></p></div></div>
+  <p>휴머노이드의 긴 겨울이 지나가자 그의 생애도 지나갔습니다.<br class="d"> 봄을 가져온 사람을 기억하는 자리를 마련하였습니다.</p>
+  <p>추모글을 남겨주시면 게재해 드립니다. <a class="goleave" href="#leave-btn">글 남기기 ↓</a></p></div></div>
+  <p class="hint" style="display:none">아래로 내려가며 사람들의 이야기를 읽어 주세요</p>
 </section>
 
 <style>
@@ -132,7 +138,7 @@ footer{background:#EEF1F2}
 .event-parts dt { color: var(--green); font-size: 0.88em; font-weight: 700; }
 .event-parts dd { margin: 0; font-weight: 600; }
 </style>
-<nav class="nav sans" aria-label="주 메뉴"><div class="in"><a href="#event">행사 안내</a><a href="#voices">추모글</a><a href="#/board">전체 글</a><a href="#bio">故 박재흥 (1973–2026)</a><a href="#leave">글 남기기</a></div></nav>
+<nav class="nav sans" aria-label="주 메뉴"><div class="in"><a href="#event">행사 안내</a><a href="#voices">추모글</a><a href="#/board">전체 글</a><a href="#bio">故 박재흥 (1973–2026)</a><a href="#/robots">휴머노이드</a><a href="#leave">글 남기기</a></div></nav>
 <section id="event" class="event" aria-labelledby="event-heading">
   <div class="wrap">
     <h2 id="event-heading">행사 안내</h2>
@@ -185,14 +191,15 @@ footer{background:#EEF1F2}
 <p class="ld">휴머노이드 전신제어 기술을 개척한 연구자이자, 평생 끊임없이 도전한 공학자였습니다. 서울대학교에서 17년간 50여 명의 석박사 제자를 길렀습니다.</p>
 <div class="tl">
 <b>1991–1999</b><span>서울대학교 항공우주공학과 학사·석사</span>
-<b>1999–2006</b><span>스탠퍼드대학교 항공우주공학 박사<small>(지도교수 오사마 카팁)</small></span>
+<b>1999–2006</b><span>스탠퍼드대학교 항공우주공학 박사<small>(지도교수 Oussama Khatib)</small></span>
 <b>2006–2008</b><span>스탠퍼드대학교 AI 연구소<small>(Stanford AI Laboratory)</small> 박사후연구원</span>
-<b>2009</b><span>서울대학교 융합과학기술대학원 부임, 다이로스<small>(동적로봇시스템)</small> 연구실 설립</span>
+<b>2009</b><span>서울대학교 융합과학기술대학원 부임, 동적로봇시스템연구실<small>(DYROS)</small> 설립</span>
 <b>2015</b><span>미 국방부 주최 세계 재난로봇대회<small>(DARPA Robotics Challenge)</small> 출전,<br>서울대학교 팀 지휘, 세계 12위</span>
 <b>2015</b><span>휴머노이드 JET 개발</span>
+<b>2016</b><span>청소년 로봇 교육 프로그램 ‘다이로스 로봇스쿨’ 개설</span>
 <b>2017</b><span>한국로봇학회 보행조작연구회 창립</span>
 <b>2018–2022</b><span>융합과학기술대학원 교무부원장 및 학생부원장</span>
-<b>2019</b><span>휴머노이드 로봇 토카비<small>(TOCABI)</small> 개발</span>
+<b>2019</b><span>휴머노이드 TOCABI 개발</span>
 <b>2020</b><span>ICRA 2020<small>(국제로봇자동화학술대회)</small> 기조강연</span>
 <b>2022</b><span>국제 아바타 로봇 경진대회 ANA Avatar XPRIZE 출전, 세계 8위</span>
 <b>2022</b><span>휴머노이드·의료재활로봇 기업 ‘블루로빈’ 창업</span>
@@ -218,6 +225,27 @@ footer p{margin:0 0 6px}
   <p class="eyebrow sans">ALL TRIBUTES</p><h2>전체 추모글</h2>
   <p class="lead">추모글을 모두 모았습니다. 새 글이 도착하면 추가합니다.</p>
   <div class="chips" id="chips" style="display:none"></div><div class="list" id="blist"></div>
+</div></section></main>
+<style>
+.rbw .rr{display:grid;grid-template-columns:1fr;gap:20px;padding:34px 0;border-top:1px solid var(--line,#d9ded9)}
+@media(min-width:820px){.rbw .rr{grid-template-columns:1.1fr 1fr;gap:36px;align-items:center}}
+.rv{display:block;position:relative;width:100%;aspect-ratio:16/9;border:1px solid #d5dad5;text-decoration:none;color:#334}
+.rv .pl{position:absolute;right:14px;bottom:14px;width:48px;height:48px;border-radius:50%;background:rgba(20,30,35,.85)}
+.rv .pt{position:absolute;right:26px;bottom:26px;border-style:solid;border-width:12px 0 12px 19px;border-color:transparent transparent transparent #fff}
+.rv .lb{display:none}
+.rbw{max-width:980px!important;width:100%}
+.rt h3{font-size:26px;margin:0 0 4px;letter-spacing:.02em}
+.rt .rs{font-size:14px;color:#6a7a86;margin:0 0 14px}
+.rt p{font-size:15.5px;line-height:1.85;margin:0 0 12px;word-break:keep-all}
+.rt p.pd{color:#8a96a0}
+
+.rt .robot-source{font-size:13px;color:var(--green);margin-top:14px}.rt .robot-source a{text-underline-offset:3px}
+</style>
+<main id="view-robots" class="view" hidden><div class="topbar sans"><div class="in"><a href="#/">← 처음으로</a><a href="#leave">글 남기기</a></div></div>
+<section class="bd"><div class="wrap rbw"><p class="eyebrow sans">HIS ROBOTS</p><h2>겨울을 지나온 휴머노이드들</h2>
+<div class="rr"><a class="rv" href="https://www.youtube.com/watch?v=Bxj5Hv6g4Gw" target="_blank" rel="noopener" aria-label="P-73 영상 보기 (YouTube)" style="background:#f6f6f4 url(./assets/robot-p73.jpg) center/cover"><span class="pl"></span><span class="pt"></span><span class="lb">영상 보기 (YouTube)</span></a><div class="rt"><h3>P-73</h3><p class="rs">2025 · 양팔 정밀조작 이족보행 휴머노이드</p><p>P-73은 키 173cm, 무게 약 80kg의 성인 남성 체격에 전신 32자유도를 갖춘 휴머노이드입니다. 서울대 동적로봇시스템연구실(DYROS)과 박재흥 교수가 창업한 블루로빈이 함께 만든 첫 번째 휴머노이드입니다. 가볍고 빠른 로봇보다 높은 페이로드와 안정적인 성능을 우선하는 철학으로 설계했습니다. 팔은 7자유도로 한 팔에 8kg까지 감당하고, 다리는 12자유도로 무릎이 150도까지 굽혀집니다.</p><p>병원에서는 의료진을 돕고 환자를 부축하거나 의료 집기를 나르는 일을, 가정에서는 청소와 짐 옮기기, 설거지를, 공장과 건설 현장에서는 무거운 작업을 맡기는 것을 목표로 합니다. 머리는 날렵함보다 친근하고 귀여운 모습으로 만들어, 환자도 부담 없이 다가갈 수 있게 했습니다.</p></div></div>
+<div class="rr"><a class="rv" href="https://www.youtube.com/watch?v=rehGcSoCrSU" target="_blank" rel="noopener" aria-label="TOCABI 영상 보기 (YouTube)" style="background:#f6f6f4 url(./assets/robot-tocabi.jpg) center/cover"><span class="pl"></span><span class="pt"></span><span class="lb">영상 보기 (YouTube)</span></a><div class="rt"><h3>TOCABI</h3><p class="rs">2019 · 휴머노이드 TOCABI</p><p>토카비(TOCABI)는 서울대학교 동적로봇시스템연구실(DYROS)이 개발한 사람 크기의 이족보행 휴머노이드입니다. 이름은 토크 제어 기반의 순응형 이족보행 로봇(TOrque COntrolled compliAnt Biped)을 뜻합니다. 각 팔에 8자유도를 갖춰 넓은 작업 공간을 확보했고, 전신 제어를 바탕으로 보행과 양팔 조작을 하나의 플랫폼에서 연구할 수 있도록 설계했습니다.</p><p>Team SNU는 토카비를 ANA Avatar XPRIZE에 출전시켰습니다. 조작자가 떨어진 곳에서 로봇을 움직여 현장의 물체를 다루는 원격 아바타 시스템으로, 이족보행과 전신 제어는 사람을 대신해 현장에서 작업하기 위한 기반이었습니다.</p><p class="robot-source"><a href="https://assets-us-01.kc-usercontent.com/5cb25086-82d2-4c89-94f0-8450813a0fd3/551108bb-8ed1-473c-823d-55c2245584b7/Avatar_Finalist%20Team%20Deck%20for%20Investors%20-%20V8%20Mobile%20Friendly%204%5B1%5D.pdf#page=18" target="_blank" rel="noopener">ANA Avatar XPRIZE Team SNU 소개</a></p></div></div>
+<div class="rr"><a class="rv" href="https://www.youtube.com/watch?v=BgSKvUqcfSo" target="_blank" rel="noopener" aria-label="JET 영상 보기 (YouTube)" style="background:#f6f6f4 url(./assets/robot-jet.jpg) center/cover"><span class="pl"></span><span class="pt"></span><span class="lb">영상 보기 (YouTube)</span></a><div class="rt"><h3>JET <small style="font-size:15px;font-weight:600;color:#2f5a2a;letter-spacing:0;margin-left:6px">DARPA 로보틱스 챌린지 Team SNU 12위</small></h3><p class="rs">재난 대응 로봇에서 발전한 산업·서비스용 휴머노이드</p><p>JET는 서울대학교 Team SNU가 2015년 DARPA 로보틱스 챌린지 결선에서 사용한 THORMANG을 바탕으로 개발한 휴머노이드입니다. Team SNU는 재난 대응 과제를 수행한 이 대회에서 12위를 기록했습니다.</p><p>후속 플랫폼인 JET는 다리를 길게 하고 관절 가동 범위를 넓혀 전신 작업 공간을 확대했습니다. 외부 접촉에 유연하게 대응하는 모듈형 구동기를 적용했고, 계단 오르기와 차량에서 내리기, 원격 물체 조작 실험으로 설계를 검증했습니다.</p><p class="robot-source"><a href="https://doi.org/10.3390/app11136152" target="_blank" rel="noopener">JET 설계 논문</a></p></div></div>
 </div></section></main>
 <main id="view-post" class="view"><div class="topbar sans"><div class="in"><a href="#/board">← 전체 추모글</a><a href="#/">처음으로</a></div></div>
 <article class="post"><div class="wrap" id="post"></div></article></main><script src="./tributes.js"></script>
